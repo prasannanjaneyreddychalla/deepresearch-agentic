@@ -1,0 +1,20 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.egg-info/
+
+# Virtual envs
+venv/
+.env/
+
+# OS junk
+.DS_Store
+
+# IDE
+.vscode/
+.idea/
+
+# Logs
+*.log
